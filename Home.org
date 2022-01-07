@@ -16,4 +16,4 @@ This course starts off very simple so many things I already know but I still wan
 review. 
 
 ** Link to course
-[[Link to all courses on Udemy][https://www.udemy.com/home/my-courses/learning/]]
+[[https://www.udemy.com/home/my-courses/learning/][Link to all Udemy Courses]]
