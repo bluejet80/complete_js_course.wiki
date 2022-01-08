@@ -1,0 +1,45 @@
+
+* Operators 
+The 'typeof' operator
+
+* Type Conversion
+you can use the Number() function to convert a string to a number and then the String() function to convert a number to a string
+
+There is also a couple of things to note here:
+#+begin_src javascript
+const num1 = '12' + 3 + 2   // This will produce the string '1232'
+const num2 = 45 + '13' - 12 // This will produce the number 4501
+const num3 = '24' - '3' - '10' // This will produce the number 11
+#+end_src
+
+* Let, Const and Var
+Its simple. Always use Const unless you are creating a variable that you know will change, then use let. Never Use Var.
+
+* Operator Precedence
+[[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_Precedence][Link to MDN Operator Precedence Website]]
+
+This is all about the order in which the operators will be executed.
+
+* Strings and Template Literals
+There are a couple of different ways of getting variables into strings. 
+** You can use the + to concatenate
+#+begin_src javascript
+console.log("Hey there " + firstName + ", its " + dayOfWeek + " and I am hungry")
+#+end_src
+
+** You can use the comma
+#+begin_src javascript
+console.log("Hey there", firstName, ", its", dayOfWeek, "and I am hungry")
+#+end_src
+
+** Or you can use a Template Literal(Backtick)
+#+begin_src javascript
+console.log(`Hey there ${firstName}, its ${dayOfWeek} and I am hungry`)
+#+end_src
+
+Some porgrammers just use backtick for all of their string creation and then if they
+need or want to add a variable, it is super easy to do so. 
+
+Also you can introduce newlines very easy with the backticks as well.
+
+*
