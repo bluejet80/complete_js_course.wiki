@@ -8,10 +8,24 @@ You implement strict mode by adding the string 'use strict' to the beginning of 
 With a function declaration a name for the function is specified
 
 #+begin_src javascript
-const age = 23;
-age >= 18 ? console.log(`I can drink beer.`) : console.log(`I must drink water`);
-// This would print 'I can drink beer.' to the console. 
+function fruitProcessor(apples, oranges) {
+    console.log(apples, oranges);
+    const juice = `Juice with ${apples} apples and ${oranges} oranges.`;
+    return juice;
+}
+
+const appleJuice = fruitProcessor(3. 4);
+console.log(appleJuice) // prints juice to the console
+
 #+end_src
 
 *** Function Expression
 With a function expression the name for the function is not specified and instead the anonymous function is assigned to a variable.
+
+#+begin_src javascript
+
+
+const appleJuice = fruitProcessor(3. 4);
+console.log(appleJuice) // prints juice to the console
+
+#+end_src
