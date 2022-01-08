@@ -43,19 +43,28 @@ Some programmers choose to have everything stored in a variable. Function expres
 
 * Arrow Functions
 
-An arrow function is a shorter form of function expression that is more compact and easier to write. And as I have read it takes care of the
-hoisting problem that normal function expression have. 
+An arrow function is a shorter form of function expression that is more compact and easier to write. However Arrow functions DO NOT get a 'this' keyword. 
 
 #+begin_src javascript
 
-const calcAge = function (birthYear) {
+const calcAge2 = function (birthYear) {
     return 2037 - birthYear;
 }
 
-const age1 = calcAge(1991)
-console.log(age1);
+const age2 = calcAge2(1991)
+console.log(age2); //prints 46
+
+// Arrow Function
+
+const calcAge3 = birthYear => 2037 - birthYear
+
+const age3 = calcAge3(1930);
+console.log(age3); //prints 107
 
 #+end_src
+
+
+
 
 
 
