@@ -24,8 +24,11 @@ With a function expression the name for the function is not specified and instea
 
 #+begin_src javascript
 
+const calcAge = function (birthYear) {
+    return 2037 - birthYear;
+}
 
-const appleJuice = fruitProcessor(3. 4);
-console.log(appleJuice) // prints juice to the console
+const age1 = calcAge(1991)
+console.log(age1);
 
 #+end_src
