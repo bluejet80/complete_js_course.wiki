@@ -42,4 +42,47 @@ need or want to add a variable, it is super easy to do so.
 
 Also you can introduce newlines very easy with the backticks as well.
 
-*
+* Equality Operators
+
+The == is a loose equality operator. It will show equality for strings and numbers
+#+begin_src javascript
+const boolean1 = '10' == 10 // this will register as true.
+const boolean2 = '10' === 10 // this will register as false.
+#+end_src
+
+Always use the triple equals ===
+
+* 5 Falsy Values
+  - Zero
+  - Empty String
+  - undefined
+  - null
+  - NaN
+
+Just like with numbers and strings you can use the Boolean() function to convert anything to boolean.
+
+* Boolean Logic
+
+Boolean logic is a branch of Computer Science that uses true and false values to solve complex logical problems. 
+
+** Several Logical Operators are used
+  - AND Operator &&
+  - OR Operator ||
+  - NOT Operator !
+
+* Switch Statement 
+Just remember to add a break keyword after each case in the switch statement.
+
+* The Conditional Operator
+#+begin_src javascript
+const age = 23;
+age >= 18 ? console.log(`I can drink beer.`) : console.log(`I must drink water`); 
+#+end_src
+
+Here we see the syntax and how the conditional operator works. 
+
+
+
+
+
+
