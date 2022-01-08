@@ -90,6 +90,7 @@ const drink = age >= 18 ? 'wine' : 'water';
 console.log(drink)
 #+end_src
 
+This also means that with the conditional operator you can have conditionals inside template literals. 
 
 
 
