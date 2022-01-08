@@ -72,6 +72,12 @@ console.log(yearUntilRetirement(1991, 'Jimmy'));
 
 #+end_src
 
+* Functions calling other functions
+
+#+begin_src javascript
+
+
+#+end_src
 
 
 
