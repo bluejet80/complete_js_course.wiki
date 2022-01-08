@@ -39,7 +39,24 @@ But with function expressions, the function can not be called before it is decla
 It might be a good habit to get into to write mostly function expressions because then your code will be organized better because you are forced
 to declare the functions before you use them. 
 
-* 
+Some programmers choose to have everything stored in a variable. Function expressions are a way of doing that. 
+
+* Arrow Functions
+
+An arrow function is a shorter form of function expression that is more compact and easier to write. And as I have read it takes care of the
+hoisting problem that normal function expression have. 
+
+#+begin_src javascript
+
+const calcAge = function (birthYear) {
+    return 2037 - birthYear;
+}
+
+const age1 = calcAge(1991)
+console.log(age1);
+
+#+end_src
+
 
 
 
