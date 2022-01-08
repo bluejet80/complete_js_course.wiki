@@ -1,0 +1,17 @@
+* Strict Mode
+Strict mode is a mode that makes your code more secure. 
+
+You implement strict mode by adding the string 'use strict' to the beginning of your script file. 
+
+* Different ways of writing functions
+*** Function Declaration
+With a function declaration a name for the function is specified
+
+#+begin_src javascript
+const age = 23;
+age >= 18 ? console.log(`I can drink beer.`) : console.log(`I must drink water`);
+// This would print 'I can drink beer.' to the console. 
+#+end_src
+
+*** Function Expression
+With a function expression the name for the function is not specified and instead the anonymous function is assigned to a variable.
