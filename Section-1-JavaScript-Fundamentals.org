@@ -76,10 +76,19 @@ Just remember to add a break keyword after each case in the switch statement.
 * The Conditional Operator
 #+begin_src javascript
 const age = 23;
-age >= 18 ? console.log(`I can drink beer.`) : console.log(`I must drink water`); 
+age >= 18 ? console.log(`I can drink beer.`) : console.log(`I must drink water`);
+// This would print 'I can drink beer.' to the console. 
 #+end_src
 
 Here we see the syntax and how the conditional operator works. 
+
+Conditional Operator is an expression and can be used to define variables like this:
+
+#+begin_src javascript
+const age = 23;
+const drink = age >= 18 ? 'wine' : 'water';
+console.log(drink)
+#+end_src
 
 
 
