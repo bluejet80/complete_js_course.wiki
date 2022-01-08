@@ -32,3 +32,15 @@ const age1 = calcAge(1991)
 console.log(age1);
 
 #+end_src
+
+The biggest difference right now, between the two is that with function declarations, the function can be called before it is declared. 
+But with function expressions, the function can not be called before it is declared. Internally this happens due to a process called hoisting.
+
+It might be a good habit to get into to write mostly function expressions because then your code will be organized better because you are forced
+to declare the functions before you use them. 
+
+* 
+
+
+
+
