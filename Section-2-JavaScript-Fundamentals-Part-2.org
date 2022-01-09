@@ -72,12 +72,11 @@ console.log(yearUntilRetirement(1991, 'Jimmy'));
 
 #+end_src
 
-* Functions calling other functions
+* Arrays
 
-#+begin_src javascript
+You can have expressions as elements of an array.
 
 
-#+end_src
 
 
 
