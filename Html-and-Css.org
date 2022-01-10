@@ -1,0 +1,16 @@
+* HTML and CSS
+** HTML 
+*** Always put link to JavaScript file close to the end of the document. 
+
+** CSS
+*** Always clear out existing formatting
+To clear out existing formatting just use 
+#+begin_src css
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#+end_src
