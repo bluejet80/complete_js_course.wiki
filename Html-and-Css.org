@@ -18,4 +18,15 @@ To clear out existing formatting just use
 * Markdown Info
 [[https://www.markdownguide.org/basic-syntax/][Info about Markdown]]
 
+** Helpful Hints
+  - To create a line break end the line with two or more spaces.
+  - use ''' (three single quotes) to signal a code block, begining and end.
+  - Images are done like this -  ![Tux, the Linux mascot](/assets/images/tux.png)
+  - horizontal rules are three or more asterisk(*) or dashes(-)
+  - hyperlinks are done like this  - [Duck Duck Go](https://duckduckgo.com)
+  - URLs and emails look like this  -  <email@email.com> <www.google.com>
+  - Reference links within the document: toplink: [html/css][1] bottomlink: [1]:
+  - linking Images goes like this 
+
+[![An old rock in the desert](/assets/images/shiprock.jpg "Shiprock, New Mexico by Beau Rogers")](https://www.flickr.com/photos/image1.jpg)
 
