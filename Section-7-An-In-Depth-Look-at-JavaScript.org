@@ -1,0 +1,21 @@
+* JavaScript Overview
+JavaScript is a:
+  - High-level
+  - Prototype-Based Object-Oriented
+  - Multi-Paradigm
+  - Interpreted or Just-in-time Compiled
+  - Dynamic
+  - Single Threaded
+  - Garbage-Collected
+  - First-Class Functions
+  - Non-Blocking Event Loop Concurrency Model
+
+* High-Level Language
+  The difference between a low-level and a high-level language is that
+in a low-level language, like C for instance, you have to write code 
+that will specifically manage the memory and cpu hardware of the computer. 
+JavaScript is considered a high-level language and so these considerations
+are actually taken care of by the programming language itself. 
+The downside to this is that program written in a high-level language will 
+never be as fast or optimized as those written in a low-level language. 
+
