@@ -1,0 +1,25 @@
+* Manipulating CSS Classes
+In this section we are using CSS classes to change the content on the page and
+how it is viewed. 
+
+Setting up CSS classes that are collections of different styles and then using eventHandlers
+to either add, or remove or check if the class exists in a section of the webpage is very useful. 
+
+** handling keyboard presses
+Keyboard presses are what we consider global events. And so when we setup an eventListener it is 
+done on the document object. 
+
+There are actually three different types of events dealing with the keyboard. 
+  - keydown event / this event is fired once as soon as we press a key on the keyboard.
+  - keyup event / this one only happens when we lift our finger up off of a key on the keyboard
+  - keypress event / this is fired continuously while we have a key pressed on the keyboard
+
+Now inside the addEventListener function, if there is no argument specified then the function will
+be ran whenever ANY key is pressed on the keyboard. For this example we want something to happen when
+we press the ESC key. So we must specify an argument, it doesn't matter what the name of the argument is,
+normally people will call it just 'e' or 'event' but it can be named anything. 
+
+The important thing here about specifying an argument is that when you do, you will now gain access to the
+keypress object that is created when the key is pressed on the keyboard. And with access to this data you 
+can then setup a if conditional to check to see what key is being pressed and then decide to do something 
+when a specific key is pressed. 
