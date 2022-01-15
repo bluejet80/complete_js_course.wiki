@@ -4,3 +4,27 @@ In this section we learn:
   - What is the JavaScript Runtime?
   - How does JavaScript Compile code into Machine Language?
 
+** What is the JavaScript Engine?
+The JavaScript Engine is simply a program that executes JavaScript Code.
+Every Browser has its own JavaScript engine but the most popular engine
+is the V8 Engine created by Google. The V8 engine powers google Chrome
+and Node.js. 
+
+*** What is important to know is the components of a JavaScript Engine, and 
+how it works. 
+
+**** Any JavaScript Engine always contains a 
+  - Call Stack
+  - Heap
+
+The Call Stack is where our code is actually executed using something 
+called Execution Contexts. Then the Heap is an unstructured memory 
+pool which contains all of our objects and variables that are used 
+within our code. 
+
+**** But How is the code compiled into Machine Code? 
+
+ 
+
+
+
