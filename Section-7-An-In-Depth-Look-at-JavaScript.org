@@ -10,12 +10,57 @@ JavaScript is a:
   - First-Class Functions
   - Non-Blocking Event Loop Concurrency Model
 
-* High-Level Language
-  The difference between a low-level and a high-level language is that
+** High-Level Language
+The difference between a low-level and a high-level language is that
 in a low-level language, like C for instance, you have to write code 
 that will specifically manage the memory and cpu hardware of the computer. 
 JavaScript is considered a high-level language and so these considerations
 are actually taken care of by the programming language itself. 
 The downside to this is that program written in a high-level language will 
 never be as fast or optimized as those written in a low-level language. 
+
+** Garbage-Collection
+One of the powerful tools that takes memory management away from us developers 
+is Garbage Collection. This is basically an algorithm within the JavaScript
+engine that automatically removes old unused objects from the computer memory.
+This is done in order to not clog up the memory with unused stuff.
+
+** Interpreted or Just-In-Time Compiled Language
+The computers processor only understands binary code, and so every program 
+must be compiled into machine code for it to be executed by the processor.
+With JavaScript this compiling happens within the JavaScript Engine. 
+
+** Multi-Paradigm Language
+In programming a paradigm is an approach and a mindset of structuring code,
+which will direct your coding style and technique. 
+
+Three Popular Paradigms are 
+  - Procedural Programming
+  - Object-Oriented Programming (OOP)
+  - Functional Programming (FP)
+
+*** Procedural Programming
+Procedural Programming is what we have been doing up til this point. We 
+organize the code in a very linear fashion with some functions in between. 
+
+*** Object-Oriented Programming
+
+*** Functional Programming
+
+
+Programming Paradigms can also be classified as either:
+  - Imperative 
+  - Declarative
+
+Now many programming languages are either one paradigm or another. But JavaScript 
+does ALL of it. This makes JavaScript very flexible and versatile, allowing the
+developer to do whatever they wish to do. 
+
+
+** Prototype-based Object-Oriented Approach
+When considering the Object-oriented Paradigm, JavaScript uses a Prototype-based
+Object-oriented approach. What that actually means is that within JavaScript
+pretty much everything is considered an Object, except for primitive values.
+
+
 
