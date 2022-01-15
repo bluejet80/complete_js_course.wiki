@@ -23,6 +23,30 @@ pool which contains all of our objects and variables that are used
 within our code. 
 
 **** But How is the code compiled into Machine Code? 
+Well to understand this we first must explain the difference between 
+Compilation and Interpretation.
+
+***** Compilation 
+The entire source code is converted into machine code all at once. And 
+then this machine code is written into a file that can be executed by 
+the computer. In compilation there are two step that need to happen. 
+First the code is compiled and then at some later time it is executed. 
+
+***** Interpretation
+With an interpretation, the interpreter runs through the source code 
+and executes it line by line. In interpretation there is only one
+process that happens the interpreter reads a line of code and it is
+compiled and executed right then and there. 
+
+**** Modern JavaScript
+Modern JavaScript uses a combination of these two types and it is called 
+Just-In-Time Compilation(JIT). This is where the entire source code is
+converted into machine language and then executed immediately after that. 
+
+**** How 
+
+
+
 
  
 
