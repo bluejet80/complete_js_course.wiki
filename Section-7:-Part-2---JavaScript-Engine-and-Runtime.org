@@ -70,6 +70,9 @@ The execution of the machine code happens by the main thread, in the Call Stack.
 
 ** JavaScript Runtime
 
+[[https://github.com/bluejet80/complete_js_course/blob/master/images/javascript_runtime.png]]
+
+
 
 
 
