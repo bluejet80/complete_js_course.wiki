@@ -43,9 +43,9 @@ Modern JavaScript uses a combination of these two types and it is called
 Just-In-Time Compilation(JIT). This is where the entire source code is
 converted into machine language and then executed immediately after that. 
 
-**** How 
+**** How Does JavaScript actually compile the source code?
 
-
+https://github.com/bluejet80/complete_js_course/blob/master/images/just_in_time_comp.png
 
 
  
