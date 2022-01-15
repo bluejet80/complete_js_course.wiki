@@ -62,5 +62,45 @@ When considering the Object-oriented Paradigm, JavaScript uses a Prototype-based
 Object-oriented approach. What that actually means is that within JavaScript
 pretty much everything is considered an Object, except for primitive values.
 
+In JavaScript you are able to run methods on objects because of Prototypal Inheritance.
+Basically we create arrays from an array template, and this is called the prototype.
+This prototype contains all the array methods, and then the arrays that we create
+within our code inherit these methods from the prototype.
+
+** First-Class Functions
+This means that functions are treated just as regular variables. Meaning we can pass
+functions into other functions and even return functions from functions. And this is 
+extremely powerful! This allows for many things, one in particular being able to
+use the Functional Programming Paradigm.
+
+** Dynamically Typed Language
+JavaScript is a dynamically-typed language. This means that we do not have to declare 
+variables to be a certain type. The JavaScript Engine defines the type of the variables
+when the code is compiled, or interpreted. Also the type of a variable can be easily
+changed as we reassign variables. 
+
+Some people think that dynamically-typed languages are bad because they allow the 
+introduction of bugs because variables are not distinctively typed within the code. 
+
+TypeScript is a form of JavaScript where you must manually assign types to variables. 
+These types of languages are called Strongly-Typed Languages.
+
+
+** Single Thread and Non-Blocking Event Loop Concurrency Model
+*** What is a concurrency model?
+This is just a fancy term that describes how JavaScript handles multiple tasks happening
+at the same time. 
+
+We need this because JavaScript itself runs in one Single Thread, meaning it can only do
+one thing at a time. Therefore if there was a process that was taking a long time to do 
+theoretically it would prevent other processes from being executed until that process had
+finished. 
+
+But JavaScript has something called the Event Loop that solves this issue. By using the 
+event loop, long running tasks are executed in the background to allow for other tasks
+to be executed and then brings them back to the main thread once they have finished.
+
+
+
 
 
