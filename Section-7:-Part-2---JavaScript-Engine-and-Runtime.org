@@ -47,6 +47,33 @@ converted into machine language and then executed immediately after that.
 
 [[https://github.com/bluejet80/complete_js_course/blob/master/images/just_in_time_comp.png]]
 
+
+***** The first thing that happens is that the code is Parsed
+Meaning that the code is split up into meaningful pieces in reference to the 
+JavaScript Language. Variables are separated from functions etc. And then the
+parts are collected into a data structure called the Abstract Syntax Tree(AST).
+During this time it is checked for any syntax errors, and the resulting tree will
+later be used to generate the machine code.
+
+***** Compilation is the next process
+During this process a less than optimal version of the source code is compiled, and 
+then immediately executed. Then after the execution process the same source code is 
+optimized and recompiled and then used to update the machine code that is being 
+executed. And this optimization process can occur several times and is what gives 
+the JavaScript engine its speed and efficiency. 
+
+All this parsing and optimization happens in special threads that are inaccessible
+by the source code.  Therefore it is completely separate from the main thread. 
+
+***** The Execution Process
+The execution of the machine code happens by the main thread, in the Call Stack.
+
+** JavaScript Runtime
+
+
+
+
+
  
 
 
