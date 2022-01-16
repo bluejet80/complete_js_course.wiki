@@ -54,6 +54,8 @@ const pizza = [2 * toe, 3 / toe, toe, 10 * toe];
 
 console.log(pizza);
 
+// shows how math.floor rounds down
+
 console.log(Math.floor(19.34));
 
 // reduce method
