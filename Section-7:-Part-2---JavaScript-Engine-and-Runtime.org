@@ -104,6 +104,10 @@ The Event Loop is how JavaScripts Non-Blocking Concurrency Model is implemented.
 this is an overview of how that works. 
 
 
+** Execution Contexts and the Call Stack
+
+
+
 
 
 
