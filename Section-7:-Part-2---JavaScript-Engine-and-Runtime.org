@@ -72,6 +72,39 @@ The execution of the machine code happens by the main thread, in the Call Stack.
 
 [[https://github.com/bluejet80/complete_js_course/blob/master/images/javascript_runtime.png]]
 
+Imagine the JavaScript runtime as a box which includes all the things that we need
+to run JavaScript in the Browser.
+
+*** The JavaScript Engine
+The heart of JavaScript is the Engine. However the JavaScript Engine is not enough
+by itself for us to be able to use JavaScript, we also need access to Web Based API's.
+
+*** Web Based APIs
+These are things like the DOM, things that are not a part of JavaScript but instead are 
+accessed by JavaScript through APIs. Timers are another example and the list goes on 
+and on.  The console.log is also an API. They are functionalities provided to the 
+engine but at the same time they are not a part of JavaScript. JavaScript simply gains
+access to these APIs through the global window object. 
+
+*** Callback Queue
+This is a data structure that contains all the callback functions that are ready to be
+executed. For example, we attach event handler functions to DOM elements like a button
+to react to certain events. And these event handler functions are also called call-back 
+functions. 
+
+So as the event happens a call-back function will be called. And the first thing that 
+actually happens after an event is the call-back function is placed into the callback 
+queue. Then when the Call Stack is empty, the call-back function is passed to the Stack
+so that it can be executed. And all of this happens by something called the Event Loop. 
+
+So basically the Event Loop takes call-back functions from the Callback Queue and puts 
+them in the Call Stack so that they can be executed. 
+
+The Event Loop is how JavaScripts Non-Blocking Concurrency Model is implemented. Well 
+this is an overview of how that works. 
+
+
+
 
 
 
