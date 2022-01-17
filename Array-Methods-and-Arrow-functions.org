@@ -123,3 +123,41 @@ function (a){
 a => a + 100;
 
 #+end_src
+
+** Here are the different types of functions
+
+#+begin_src javascript
+
+// Declarative Function
+
+function addDecl(a,b) {
+ return a + b; 
+}
+
+// Function Expression
+
+const addExpr = function (a, b) {
+   return a + b;
+}
+
+// Arrow Function
+
+const addArrow = (a, b) => a + b
+
+
+#+end_src
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
